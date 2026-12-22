@@ -14,12 +14,13 @@ You can use this [script](eval_weedBanana_swnet.py) to evaluate the mask results
  
 # Citation
 If you use the SWNet, please cite the following paper
-```
- @inproceedings{velesaca2026swnet,
-  title={SWNet: A Cross-Spectral Network for Camouflaged Weed Detection},
-  author={Velesaca, Heny O and Miranda, Luigi and Sappa, Angel},
-  booktitle={Proceedings of the IEEE/CVF conference on computer vision and pattern recognition workshops},
-  pages={1--8},
-  year={2026}
-}    
+```    
+@InProceedings{velesaca2026swnet,
+    author    = {Velesaca, Henry O. and Miranda, Luigi and Sappa, Angel D.},
+    title     = {SWNet: A Cross-Spectral Network for Camouflaged Weed Detection},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+    month     = {June},
+    year      = {2026},
+    pages     = {1441-1450}
+} 
 ```
